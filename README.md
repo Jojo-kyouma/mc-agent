@@ -48,4 +48,4 @@ uv sync
 ## Subjects touched upon
 
 ### Agentic AI
-The minecraft environment can be used to explore limitations/opportunities of Agentic AI. Agentic AI might primarily interact with APIs, and that is precisely what this agent does.
+The minecraft environment can be used to explore limitations/opportunities of Agentic AI.
