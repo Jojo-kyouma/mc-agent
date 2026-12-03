@@ -1,6 +1,8 @@
 ## Discontinued
 The project worked functionally but hit a reliability ceiling due to programmatic block queries rather than a true vision neural network, which would be needed to continue. Besides, mineflayer's programmatic approach to body orientation is not sufficient and would need a RL pipeline replacement.
 
+Long-term project value might be solely entertainment. 
+
 # Minecraft Autonomous AI Agent
 
 This project implements an autonomous Minecraft agent powered by Google Gemini. It uses a Node.js "bridge" to interface with the game via Mineflayer and a Python "cortex" for high-level reasoning, long-term memory, and cognitive processing.
