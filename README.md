@@ -1,5 +1,5 @@
 ## Discontinued
-The project worked functionally but hit a reliability ceiling due to programmatic block queries rather than a true vision neural network, which would be needed to continue.
+The project worked functionally but hit a reliability ceiling due to programmatic block queries rather than a true vision neural network, which would be needed to continue. Besides, mineflayer's programmatic approach to body orientation is not sufficient and would need a RL pipeline replacement.
 
 # Minecraft Autonomous AI Agent
 
